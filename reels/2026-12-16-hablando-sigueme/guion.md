@@ -1,41 +1,37 @@
 # Reel hablando a cámara + CTA sígueme (miércoles 16 dic)
 
-Tema: el turrón "sin azúcar" y los polioles. Duración ~30 s.
-Texto en pantalla arriba: "El turrón que MÁS te puede hinchar en Navidad"
-Atrezo opcional: una tableta de turrón o bombones "sin azúcar", enseñando la etiqueta.
+Tema: por qué te levantas con la barriga plana y por la noche estás hinchada. Duración ~35 s.
+Texto en pantalla arriba: "Por la mañana plana y por la noche como si estuvieras embarazada"
 
 ## Guion
 [GANCHO]
-"Si este año te pasas al turrón sin azúcar para no hincharte, puede que te esté pasando justo lo contrario."
+"¿Te levantas con la barriga plana y por la noche parece que estés embarazada? Te explico por qué pasa."
 
-[EXPLICACIÓN]
-"Muchos turrones y bombones sin azúcar llevan maltitol, sorbitol, xilitol o isomalt. Son polioles: tu intestino apenas los absorbe, llegan al colon, fermentan y producen gas."
+[POR QUÉ]
+"Durante el día vas sumando: lo que comes, el aire que tragas y los gases que se producen al digerir. Si tu intestino es más sensible, nota mucho más esa presión."
 
-[DATO]
-"De hecho, por eso en el envase pone: 'un consumo excesivo puede producir efectos laxantes'."
+[DATO QUE NO SABEN]
+"Y hay algo que casi nadie sabe: en muchas mujeres, cuando el intestino nota esa presión, el diafragma baja y los músculos del abdomen se relajan. Por eso la barriga sale hacia fuera, aunque no haya tanto gas."
 
-[QUÉ HACER]
-"Si tienes la barriga sensible, mira la etiqueta: si ves ingredientes que acaban en -itol, o isomalt, ojo. A veces sienta mejor una porción pequeña del turrón de siempre, comida despacio."
+[MENSAJE]
+"Por la noche, durante el sueño, todo se recoloca y por la mañana vuelves a estar plana. Que pase de vez en cuando es normal. Que pase cada día y te haga ir incómoda, no."
 
 [CTA]
-"Soy Ruth, dietista especializada en hinchazón abdominal. Sígueme y estas fiestas no te pillan por sorpresa."
+"Soy Ruth, dietista especializada en hinchazón abdominal. Sígueme si quieres entender tu barriga y dejar de vivir con ella hinchada."
 
 ## Descripción
-"Sin azúcar" no siempre significa "más ligero" para tu barriga 🍫
+Por la mañana, barriga plana. Por la noche, no te cierra el pantalón. ¿Te suena? 👀
 
-Muchos turrones, bombones y polvorones sin azúcar se endulzan con polioles: maltitol, sorbitol, xilitol, isomalt…
+No es que engordes durante el día. Es tu digestión:
+🎁 Vas sumando comida, aire y gases
+🎁 Si tu intestino es más sensible, nota más esa presión
+🎁 Y en muchas mujeres, el diafragma baja y el abdomen se relaja… y la barriga sale hacia fuera
 
-Tu intestino los absorbe muy poco, así que llegan al colon, fermentan y producen gas. Por eso la etiqueta avisa de que "un consumo excesivo puede producir efectos laxantes".
+De vez en cuando, es normal. Cada día y con molestias, no deberías normalizarlo.
 
-🔎 Truco: busca en los ingredientes palabras que acaban en -itol.
+Sígueme si quieres entender qué le pasa a tu barriga ✨
 
-No hace falta renunciar al turrón: si tu barriga es sensible, una porción pequeña del de siempre, saboreada con calma, puede sentarte mejor.
-
-📌 Guárdalo para cuando vayas al súper.
-
-Sígueme para más consejos para tu digestión estas fiestas ✨
-
-#turron #navidad #hinchazonabdominal #digestion #barrigahinchada #dietista #saluddigestiva
+#hinchazonabdominal #barrigahinchada #digestion #saluddigestiva #dietista
 
 ## Comentario fijado
-¿Lo sabías? Mira la etiqueta del que tienes en casa y cuéntame 👀
+¿A qué hora empieza a hincharse la tuya? 👇
