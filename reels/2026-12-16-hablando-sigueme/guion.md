@@ -1,37 +1,34 @@
 # Reel hablando a cámara + CTA sígueme (miércoles 16 dic)
 
-Tema: por qué te levantas con la barriga plana y por la noche estás hinchada. Duración ~35 s.
-Texto en pantalla arriba: "Por la mañana plana y por la noche como si estuvieras embarazada"
+Tono: cercano, como hablando con una amiga. Nada de lista de consejos. ~30 s.
+Texto en pantalla arriba: "Quedan pocos días para Navidad y ya estás pensando en tu barriga"
 
 ## Guion
 [GANCHO]
-"¿Te levantas con la barriga plana y por la noche parece que estés embarazada? Te explico por qué pasa."
+"Quedan pocos días para Navidad y tú ya estás pensando en qué vas a comer… y en cómo vas a acabar después."
 
-[POR QUÉ]
-"Durante el día vas sumando: lo que comes, el aire que tragas y los gases que se producen al digerir. Si tu intestino es más sensible, nota mucho más esa presión."
+[LO QUE SIENTE]
+"Ya estás pensando qué ropa te vas a poner para que no se te note la barriga. Si comer algo antes de ir para no picar. Si ese plato te sentará mal. Y mientras todos hablan y se ríen en la mesa, tú estás pendiente de tu barriga."
 
-[DATO QUE NO SABEN]
-"Y hay algo que casi nadie sabe: en muchas mujeres, cuando el intestino nota esa presión, el diafragma baja y los músculos del abdomen se relajan. Por eso la barriga sale hacia fuera, aunque no haya tanto gas."
+[EMPATÍA]
+"Y te entiendo. Cuando llevas tiempo hinchándote, la comida deja de ser un placer y se convierte en algo que tienes que controlar."
 
-[MENSAJE]
-"Por la noche, durante el sueño, todo se recoloca y por la mañana vuelves a estar plana. Que pase de vez en cuando es normal. Que pase cada día y te haga ir incómoda, no."
+[GIRO]
+"Pero la Navidad no debería ser eso. No se trata de comer menos ni de pasarlo mal. Se trata de entender qué le sienta bien a tu barriga, para poder sentarte a la mesa tranquila."
 
 [CTA]
-"Soy Ruth, dietista especializada en hinchazón abdominal. Sígueme si quieres entender tu barriga y dejar de vivir con ella hinchada."
+"Estos días voy a compartir lo que yo haría en tu lugar. Sígueme si este año quieres disfrutar la Navidad, no sobrevivirla."
 
 ## Descripción
-Por la mañana, barriga plana. Por la noche, no te cierra el pantalón. ¿Te suena? 👀
+La Navidad es para disfrutarla, no para sobrevivirla 🎄
 
-No es que engordes durante el día. Es tu digestión:
-🎁 Vas sumando comida, aire y gases
-🎁 Si tu intestino es más sensible, nota más esa presión
-🎁 Y en muchas mujeres, el diafragma baja y el abdomen se relaja… y la barriga sale hacia fuera
+Si ya estás pensando en qué ropa ponerte para que no se note la barriga, o en qué plato te sentará mal, no eres la única. Le pasa a muchísimas mujeres.
 
-De vez en cuando, es normal. Cada día y con molestias, no deberías normalizarlo.
+Estos días te voy a contar lo que yo haría en tu lugar para llegar a la mesa tranquila, sin dietas ni renuncias.
 
-Sígueme si quieres entender qué le pasa a tu barriga ✨
+Sígueme para no perdértelo ✨
 
-#hinchazonabdominal #barrigahinchada #digestion #saluddigestiva #dietista
+#navidad #hinchazonabdominal #barrigahinchada #digestion #dietista
 
 ## Comentario fijado
-¿A qué hora empieza a hincharse la tuya? 👇
+¿Qué es lo que más te preocupa de las comidas de Navidad? 👇
