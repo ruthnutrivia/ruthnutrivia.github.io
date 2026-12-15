@@ -1,38 +1,41 @@
 # Reel hablando a cámara + CTA sígueme (miércoles 16 dic)
 
-Duración: 30-40 s. Texto en pantalla arriba: "3 errores que te hinchan en las comidas de Navidad"
+Tema: el turrón "sin azúcar" y los polioles. Duración ~30 s.
+Texto en pantalla arriba: "El turrón que MÁS te puede hinchar en Navidad"
+Atrezo opcional: una tableta de turrón o bombones "sin azúcar", enseñando la etiqueta.
 
 ## Guion
-[GANCHO 0-3 s]
-"Si en Navidad acabas con la barriga como un globo, seguramente estés haciendo alguno de estos 3 errores."
+[GANCHO]
+"Si este año te pasas al turrón sin azúcar para no hincharte, puede que te esté pasando justo lo contrario."
 
-[ERROR 1]
-"Uno: llegar a la comida con muchísima hambre. Pasas la mañana sin comer para 'dejar hueco', llegas con ansia, comes rapidísimo y te hinchas. Mejor desayuna normal."
+[EXPLICACIÓN]
+"Muchos turrones y bombones sin azúcar llevan maltitol, sorbitol, xilitol o isomalt. Son polioles: tu intestino apenas los absorbe, llegan al colon, fermentan y producen gas."
 
-[ERROR 2]
-"Dos: comer sin masticar y hablando sin parar. Tragas mucho aire y tu digestión lo nota. Come despacio, aunque sea una comida larga."
+[DATO]
+"De hecho, por eso en el envase pone: 'un consumo excesivo puede producir efectos laxantes'."
 
-[ERROR 3]
-"Tres: compensar al día siguiente. Saltarte comidas o hacer 'detox' no deshincha: lo único que consigues es llegar a la siguiente comida con más hambre. Al día siguiente, come normal y ligero."
+[QUÉ HACER]
+"Si tienes la barriga sensible, mira la etiqueta: si ves ingredientes que acaban en -itol, o isomalt, ojo. A veces sienta mejor una porción pequeña del turrón de siempre, comida despacio."
 
 [CTA]
-"Soy Ruth, dietista especializada en hinchazón abdominal. Sígueme si quieres pasar estas fiestas disfrutando y sin estar pendiente de tu barriga."
+"Soy Ruth, dietista especializada en hinchazón abdominal. Sígueme y estas fiestas no te pillan por sorpresa."
 
 ## Descripción
-Las comidas de Navidad no tienen por qué acabar con la barriga hinchada 🎄
+"Sin azúcar" no siempre significa "más ligero" para tu barriga 🍫
 
-Estos 3 errores son mucho más comunes de lo que parece:
-🎁 Llegar con muchísima hambre por "dejar hueco"
-🎁 Comer rápido y sin masticar
-🎁 Compensar al día siguiente saltándote comidas
+Muchos turrones, bombones y polvorones sin azúcar se endulzan con polioles: maltitol, sorbitol, xilitol, isomalt…
 
-Pequeños cambios que marcan la diferencia, sin renunciar a nada.
+Tu intestino los absorbe muy poco, así que llegan al colon, fermentan y producen gas. Por eso la etiqueta avisa de que "un consumo excesivo puede producir efectos laxantes".
 
-¿Te ha pasado alguno? 👇
+🔎 Truco: busca en los ingredientes palabras que acaban en -itol.
+
+No hace falta renunciar al turrón: si tu barriga es sensible, una porción pequeña del de siempre, saboreada con calma, puede sentarte mejor.
+
+📌 Guárdalo para cuando vayas al súper.
 
 Sígueme para más consejos para tu digestión estas fiestas ✨
 
-#navidad #hinchazonabdominal #digestion #barrigahinchada #dietista #saluddigestiva
+#turron #navidad #hinchazonabdominal #digestion #barrigahinchada #dietista #saluddigestiva
 
 ## Comentario fijado
-¿Cuál de los 3 haces tú? 👀
+¿Lo sabías? Mira la etiqueta del que tienes en casa y cuéntame 👀
