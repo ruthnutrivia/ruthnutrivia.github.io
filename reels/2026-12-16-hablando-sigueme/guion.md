@@ -1,23 +1,22 @@
 # Reel hablando a cámara + CTA sígueme (miércoles 16 dic)
 
 Tono: cercano, como hablando con una amiga. Nada de lista de consejos. ~30 s.
-Texto en pantalla arriba: "Quedan pocos días para Navidad y ya estás pensando en tu barriga"
+Texto en pantalla arriba: "Faltan pocos días para Navidad… y tú no piensas en los regalos"
 
-## Guion
-[GANCHO]
-"Quedan pocos días para Navidad y tú ya estás pensando en qué vas a comer… y en cómo vas a acabar después."
+## Guion (teleprompter)
+Faltan pocos días para Navidad… y tú no estás pensando en los regalos. Estás pensando en tu barriga.
 
-[LO QUE SIENTE]
-"Ya estás pensando qué ropa te vas a poner para que no se te note la barriga. Si comer algo antes de ir para no picar. Si ese plato te sentará mal. Y mientras todos hablan y se ríen en la mesa, tú estás pendiente de tu barriga."
+En qué vas a comer y en cómo vas a acabar después. En qué ropa te vas a poner para que no se te note. En si comer algo antes de ir para no picar. En si ese plato te sentará mal.
 
-[EMPATÍA]
-"Y te entiendo. Cuando llevas tiempo hinchándote, la comida deja de ser un placer y se convierte en algo que tienes que controlar."
+Y mientras todos hablan y se ríen en la mesa, tú estás pendiente de cómo te sienta cada bocado.
 
-[GIRO]
-"Pero la Navidad no debería ser eso. No se trata de comer menos ni de pasarlo mal. Se trata de entender qué le sienta bien a tu barriga, para poder sentarte a la mesa tranquila."
+Y te entiendo. Cuando llevas tiempo hinchándote, la comida deja de ser un placer y se convierte en algo que tienes que controlar.
 
-[CTA]
-"Estos días voy a compartir lo que yo haría en tu lugar. Sígueme si este año quieres disfrutar la Navidad, no sobrevivirla."
+Pero la Navidad no debería ser eso. No se trata de comer menos ni de pasarlo mal. Se trata de entender qué le sienta bien a tu barriga, para poder sentarte a la mesa tranquila.
+
+Estos días voy a compartir lo que yo haría en tu lugar.
+
+Sígueme si este año quieres disfrutar la Navidad, no sobrevivirla.
 
 ## Descripción
 La Navidad es para disfrutarla, no para sobrevivirla 🎄
