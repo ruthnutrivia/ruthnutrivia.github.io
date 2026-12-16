@@ -114,16 +114,21 @@ const carruseles = [
     ],
   },
   {
-    carpeta: '2026-12-18-menu-navidad-corto',
+    carpeta: '2026-12-18-por-que-te-hinchas-en-navidad',
     slides: [
-      { tipo: 'portada', foto: 'IMG_9299.jpg', pos: 'center 35%', nota: true, pill: 'Navidad sin hinchazón', pre: 'Guárdalo para estas fiestas', titulo: 'Qué comer en Navidad si te *hinchas*', sub: 'Del plato fuerte al brindis.' },
-      { tipo: 'menu', kicker: 'Principales', titulo: 'El plato *fuerte*', mejor: 'Pescado al horno, pavo o pollo asado, cordero o cochinillo en ración pequeña con patata.', cuidado: 'Rellenos con castañas, ciruelas y cebolla, salsas con nata, canelones con mucha bechamel.', truco: 'Pide la salsa aparte y no repitas plato hasta pasados unos minutos.' },
-      { tipo: 'tarjetas', kicker: 'Dulces y bebida', titulo: 'El turrón y *el brindis*', icono: '✦', tarjetas: [
-        ['Un trozo pequeño del dulce que más te guste', 'Despacio y disfrutándolo, sin la bandeja a mano toda la sobremesa.'],
-        ['Ojo con los «sin azúcar»', 'Los que llevan maltitol o sorbitol suelen hinchar más.'],
-        ['Brinda con cava y luego pasa al agua sin gas', 'El gas en cantidad es lo que más hincha.'],
+      { tipo: 'portada', foto: 'IMG_9786.jpg', pos: 'center 30%', abajo: true, partido: true, bajo: true, pill: 'Navidad sin hinchazón', pre: 'No es solo lo que comes', titulo: 'Por qué en Navidad te *hinchas más*', sub: 'Aunque no comas tanto.' },
+      { tipo: 'tarjetas', kicker: 'Lo que cambia esos días', titulo: 'Tu rutina *se rompe*', icono: 'num', tarjetas: [
+        ['Cenas a las 11 de la noche', 'Te acuestas con el estómago lleno y la digestión se hace mucho más pesada.'],
+        ['Horas sentada en la sobremesa', 'Sin moverte, tu intestino va más lento y el gas se acumula.'],
+        ['Comidas que no terminan nunca', 'Picas durante horas y tu digestión no descansa entre una cosa y otra.'],
       ] },
-      { tipo: 'cierre', titulo: '¿Quieres la guía completa para estas fiestas?', texto: 'Qué hacer antes, durante y el día después, y 3 infusiones para la sobremesa.', boton: ['Comenta la palabra', '«NAVIDAD»'] },
+      { tipo: 'tarjetas', kicker: 'Y además', titulo: 'Se suman *más cosas*', icono: 'num', inicio: 4, tarjetas: [
+        ['Más gas en el vaso', 'Cava, sidra y refrescos: burbujas que acaban en tu barriga.'],
+        ['Duermes peor', 'Trasnochar y el alcohol alteran tu descanso, y tu digestión lo nota al día siguiente.'],
+        ['El estrés de las fiestas', 'Compras, prisas, reuniones… Tu intestino y tu cerebro están conectados.'],
+      ] },
+      { tipo: 'frase', kicker: 'Recuerda', titulo: 'No es solo *lo que comes*', cita: 'Es cuándo, cómo y en qué momento estás. Y eso también se puede cuidar estos días.' },
+      { tipo: 'cierre', titulo: '¿Quieres llegar a Nochebuena tranquila?', texto: 'Estos días te cuento lo que hago yo para no acabar hinchada.', boton: ['Sígueme en', '@ruthjimenez.nutrivia'] },
     ],
   },
   {
