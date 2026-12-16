@@ -5,7 +5,7 @@ html,body{margin:0;background:#ddd}
 .s{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 90% 70% at 50% 40%,#3a6e57 0%,#2d5a46 55%,#1f4233 100%);font-family:'DM Serif Display',serif;color:#fbf5ea}
 .s .nieve{position:absolute;left:0;top:0;width:1080px;height:1350px}
 h1{position:absolute;margin:0;font-weight:400;line-height:.92;letter-spacing:-3px;transform:scaleX(.86);transform-origin:left top}
-.handle{position:absolute;bottom:42px;left:0;right:0;text-align:center;font-family:Inter;font-size:26px;letter-spacing:2px;color:#e8d9a8;opacity:.8}
+.handle{position:absolute;bottom:42px;left:80px;text-align:left;font-family:Inter;font-size:26px;letter-spacing:2px;color:#e8d9a8;opacity:.8}
 .foto{position:absolute;right:70px;bottom:120px;width:470px;height:620px;border-radius:40px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:6px solid #c9a24a;
  background:linear-gradient(160deg,#f1e9df,#d9c6ae)}
 .foto img{width:100%;height:100%;object-fit:cover}
@@ -52,14 +52,16 @@ const p2 = elf(brazo('M280 470 Q345 400 300 300'),
   '<path d="M185 402 Q200 412 215 402" stroke="#b5544a" stroke-width="5" fill="none" stroke-linecap="round"/>',
   guante(292, 292, 28) + brazo('M125 470 Q95 540 150 580') +
   `<g transform="rotate(-12 200 570)"><rect x="140" y="520" width="150" height="110" rx="14" fill="#2b2b2b"/><rect x="155" y="532" width="120" height="28" rx="5" fill="#9bb59b"/>${teclas}</g>` + guante(162, 585, 26));
+const peg = (f, css) => `<img src="fotos/${f}-pegatina.png" style="position:absolute;${css};filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))">`;
 const slides = [
-  `<div class="s">${nieve()}<div style="position:absolute;left:30px;bottom:0;width:470px">${p1}</div>
-   <h1 style="left:450px;top:330px;font-size:136px;width:800px">Me da pena<br>decirte <span style="color:#e3c06a">esto…</span></h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
-  `<div class="s">${nieve()}<div style="position:absolute;right:20px;bottom:0;width:500px">${p2}</div>
-   <h1 style="left:90px;top:260px;font-size:150px">Pero según<br>mis <span style="color:#e3c06a">cálculos…</span></h1>
-   <h1 style="left:90px;top:620px;font-size:62px;line-height:1.1;letter-spacing:-1px;color:#e8d9a8">quedan 6 días<br>para Nochebuena<br>y aún no tienes<br>un plan para tu<br>barriga</h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
-  `<div class="s">${nieve()}<h1 style="left:80px;top:130px;font-size:132px;width:1100px">¡Ya deberías<br>estar <span style="color:#e3c06a">siguiéndome!</span></h1>
-   <div class="cta">Estos días te cuento cómo llegar a Nochebuena <i>sin acabar hinchada</i>.<br><b>Sígueme 🎄</b></div>
-   <div class="foto"><img src="foto-arbol.png"></div><div class="handle">@ruthjimenez.nutrivia</div></div>`];
+  `<div class="s">${nieve()}${peg('IMG_7593', 'right:0;bottom:0;height:900px')}
+   <h1 style="left:80px;top:110px;font-size:140px;width:1200px">Me da pena<br>decirte <span style="color:#e3c06a">esto…</span></h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
+  `<div class="s">${nieve()}${peg('IMG_7591', 'right:0;bottom:0;height:930px')}
+   <h1 style="left:80px;top:100px;font-size:140px;width:1200px">Pero según<br>mis <span style="color:#e3c06a">cálculos…</span></h1>
+   <h1 style="left:80px;top:430px;font-size:58px;line-height:1.12;letter-spacing:-1px;color:#e8d9a8">quedan 6 días<br>para Nochebuena<br>y aún no tienes<br>un plan para<br>tu barriga</h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
+  `<div class="s">${nieve()}${peg('IMG_7603', 'right:0;bottom:0;height:800px')}
+   <h1 style="left:80px;top:110px;font-size:128px;width:1200px">¡Ya deberías<br>estar <span style="color:#e3c06a">siguiéndome!</span></h1>
+   <div class="cta" style="left:80px;bottom:auto;top:430px;width:360px">Estos días te cuento cómo llegar a Nochebuena <i>sin acabar hinchada</i>.<br><b>Sígueme 🎄</b></div>
+   <div class="handle">@ruthjimenez.nutrivia</div></div>`];
 document.getElementById('out').innerHTML = slides.join('');
 </script></body></html>
