@@ -114,6 +114,19 @@ const carruseles = [
     ],
   },
   {
+    carpeta: '2026-12-18-menu-navidad-corto',
+    slides: [
+      { tipo: 'portada', foto: 'IMG_9299.jpg', pos: 'center 35%', nota: true, pill: 'Navidad sin hinchazón', pre: 'Guárdalo para estas fiestas', titulo: 'Qué comer en Navidad si te *hinchas*', sub: 'Del plato fuerte al brindis.' },
+      { tipo: 'menu', kicker: 'Principales', titulo: 'El plato *fuerte*', mejor: 'Pescado al horno, pavo o pollo asado, cordero o cochinillo en ración pequeña con patata.', cuidado: 'Rellenos con castañas, ciruelas y cebolla, salsas con nata, canelones con mucha bechamel.', truco: 'Pide la salsa aparte y no repitas plato hasta pasados unos minutos.' },
+      { tipo: 'tarjetas', kicker: 'Dulces y bebida', titulo: 'El turrón y *el brindis*', icono: '✦', tarjetas: [
+        ['Un trozo pequeño del dulce que más te guste', 'Despacio y disfrutándolo, sin la bandeja a mano toda la sobremesa.'],
+        ['Ojo con los «sin azúcar»', 'Los que llevan maltitol o sorbitol suelen hinchar más.'],
+        ['Brinda con cava y luego pasa al agua sin gas', 'El gas en cantidad es lo que más hincha.'],
+      ] },
+      { tipo: 'cierre', titulo: '¿Quieres la guía completa para estas fiestas?', texto: 'Qué hacer antes, durante y el día después, y 3 infusiones para la sobremesa.', boton: ['Comenta la palabra', '«NAVIDAD»'] },
+    ],
+  },
+  {
     carpeta: '2026-12-14-caso-lidia',
     slides: [
       { tipo: 'portada', foto: 'IMG_6186.jpg', pos: 'center 20%', abajo: true, pill: 'Caso real', pre: '«Pero si con esta lista no puedo comer de nada»', titulo: 'De una lista de prohibidos a volver a comer', sub: 'El caso de Lidia.' },
@@ -331,6 +344,7 @@ function slideHTML(s) {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   for (const c of carruseles) {
+    if (process.env.SOLO && c.carpeta !== process.env.SOLO) continue;
     const out = path.join(DIR, 'carruseles', c.carpeta);
     fs.rmSync(out, { recursive: true, force: true });
     fs.mkdirSync(out, { recursive: true });
