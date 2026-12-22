@@ -25,16 +25,17 @@ Texto fijo arriba: Dieta FODMAP ≠ tratar el SIBO
 
 ## 3. «¿Cuándo vas a empezar de verdad?» (15-20 s, selfie)
 Texto fijo arriba: Para mujeres con SIBO que siempre lo dejan para el lunes
-- Gancho: ¿Cuando acabe este mes? ¿Cuando lleguen los resultados de la prueba? ¿Cuando haya menos lío en el trabajo?
+- Gancho: Con el SIBO siempre hay un «empiezo cuando…»
+- Cuando acabe el mes. Cuando lleguen los resultados de la prueba. Cuando haya menos lío en el trabajo.
 - El momento perfecto nunca llega… y mientras, todo sigue igual.
 - Soy Ruth, dietista. Me dedico a ayudar a mujeres con SIBO. Empezar no es hacerlo perfecto: es tener un plan que quepa en tu semana.
 - [captura perfil] CTA: Si siempre lo dejas para el lunes, sígueme.
-- (Para subirlo al perfil estos días: primera pregunta "¿Después de Reyes?")
 
 ## 4. «Lo que te dicen en cada comida familiar» (15-20 s, a cámara)
 Texto fijo arriba: SIBO y comidas familiares
-- Gancho: "¿Otra vez sin pan? Si antes comías de todo." En cada comida familiar.
-- Y quien tiene SIBO se queda pensando si exagera. No exagera: con SIBO, hay alimentos que sientan mal de verdad. Pero no tiene por qué ser para siempre.
+- Gancho: "Venga, mujer, por un poquito no te va a pasar nada." En cada comida familiar.
+- Y por no hacer un feo, acabas comiendo… y la que lo paga después eres tú.
+- Con SIBO, un poquito sí puede sentar mal. No es exagerar. Pero tampoco tiene por qué ser para siempre.
 - Soy Ruth, y en mi consulta ayudo a mujeres con SIBO a volver a comer de todo.
 - [captura perfil] CTA: Sígueme y siéntate a la mesa tranquila, diga lo que diga tu familia.
 
