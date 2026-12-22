@@ -43,5 +43,6 @@ Texto fijo arriba: SIBO y comidas familiares
 - Clip 1 [paseo]: Si has llegado hasta aquí…
 - Clip 2 [paseo]: …es porque te interesa entender el SIBO de verdad.
 - Clip 3 [tú sonriendo, mirando a un lado, sin mirar a cámara]: Soy Ruth, dietista especializada en SIBO.
-- Clip 4 [captura perfil]: Aquí no vas a ver dietas de moda ni listas de prohibidos.
-- CTA: Sígueme.
+- Clip 4 [captura perfil]: Aquí no vas a ver dietas de moda ni listas de prohibidos…
+- Clip 5 [tus manos con un plato o cocinando]: …vas a ver cómo volver a comer de todo, paso a paso.
+- Clip 6 [tú caminando de espaldas o girándote sonriendo]: Si es lo que estás buscando, sígueme 💛
