@@ -19,7 +19,7 @@ const carruseles = [
   {
     carpeta: '2026-12-23-mitos-sibo',
     slides: [
-      { tipo: 'portada', foto: 'IMG_7763.jpg', pos: 'center 20%', abajo: true, partido: true, bajo: true, pill: 'SIBO', pre: 'Lo que más se oye…', titulo: '4 mitos del SIBO *que te frenan*', sub: 'Y lo que de verdad pasa.' },
+      { tipo: 'portada', foto: 'IMG_7762.jpg', pos: 'center 22%', abajo: true, partido: true, bajo: true, pill: 'SIBO', pre: 'Lo que más se oye…', titulo: '4 mitos del SIBO *que te frenan*', sub: 'Y lo que de verdad pasa.' },
       { tipo: 'frase', kicker: 'Mito 1', titulo: '«Solo se cura con *antibióticos*»', cita: 'El antibiótico es una herramienta, no la única. Y sea cual sea el tratamiento, si no se trabaja la causa (digestión, movimiento intestinal, hábitos), es fácil que vuelva.' },
       { tipo: 'frase', kicker: 'Mito 2', titulo: '«Tendrás que comer arroz y pollo *para siempre*»', cita: 'Las dietas restrictivas son temporales. El objetivo es reintroducir alimentos poco a poco y volver a comer variado.' },
       { tipo: 'frase', kicker: 'Mito 3', titulo: '«Si quitas el gluten, *se arregla*»', cita: 'El gluten no es la causa del SIBO. Quitarlo sin motivo solo suma restricciones (salvo celiaquía o sensibilidad diagnosticada).' },
