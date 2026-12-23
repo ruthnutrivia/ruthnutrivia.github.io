@@ -24,7 +24,7 @@ const carruseles = [
       { tipo: 'frase', kicker: 'Mito 2', titulo: '«Tendrás que comer arroz y pollo *para siempre*»', cita: 'Las dietas restrictivas son temporales. El objetivo es reintroducir alimentos poco a poco y volver a comer variado.' },
       { tipo: 'frase', kicker: 'Mito 3', titulo: '«Si quitas el gluten, *se arregla*»', cita: 'El gluten no es la causa del SIBO. Quitarlo sin motivo solo suma restricciones (salvo celiaquía o sensibilidad diagnosticada).' },
       { tipo: 'frase', kicker: 'Mito 4', titulo: '«Si vuelve, es que *no tiene solución*»', cita: 'Si vuelve, es que hay algo por trabajar. Cuando se encuentra qué lo provoca y se trabaja, se puede mejorar.' },
-      { tipo: 'cierre', titulo: '¿Cuál te habían contado a ti?', texto: 'Te leo en comentarios 👇', boton: ['Para entender tu SIBO,', 'SÍGUEME'] },
+      { tipo: 'cierre', titulo: '¿Te habían dicho alguno de estos?', texto: 'Cuéntamelo en comentarios 👇', boton: ['Si quieres saber más sobre el SIBO,', 'SÍGUEME'] },
     ],
   },
   {
