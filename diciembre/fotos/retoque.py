@@ -15,19 +15,19 @@ for c, ax, ang in [((797, 902), (70, 38), -12), ((1003, 856), (78, 40), -12),
                    ((790, 830), (95, 30), -15), ((990, 770), (100, 30), -15), ((955, 1140), (130, 65), -12)]:
     skin *= 1 - ell(c, ax, ang, 10)
 # 1) suavizado de piel (separación de frecuencias): baja la textura un 55 %
-low = cv2.bilateralFilter(im, 0, 30, 9)
+low = cv2.bilateralFilter(im, 0, 18, 6)
 low = cv2.GaussianBlur(low, (0, 0), 2.5)
 high = im - cv2.GaussianBlur(im, (0, 0), 2.5)
-suave = low + high * 0.45
-out = im * (1 - skin[..., None]) + suave * skin[..., None]
+suave = low + high * 0.8
+out = im * (1 - 0.7 * skin[..., None]) + suave * 0.7 * skin[..., None]
 # 2) ojeras: aclarar y quitar el tono oscuro/violáceo bajo los ojos
 lab = cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2LAB).astype(np.float32)
 ojeras = ell((790, 962), (80, 36), -12, 14) + ell((1000, 918), (90, 38), -12, 14)
 ojeras = np.clip(ojeras, 0, 1)
 ref = cv2.GaussianBlur(lab, (0, 0), 40)
-lab[..., 0] += ojeras * np.clip(ref[..., 0] + 12 - lab[..., 0], 0, 40) * 0.9
-lab[..., 1] += ojeras * (ref[..., 1] - lab[..., 1]) * 0.5
-lab[..., 2] += ojeras * (ref[..., 2] - lab[..., 2]) * 0.5
+lab[..., 0] += ojeras * np.clip(ref[..., 0] + 12 - lab[..., 0], 0, 40) * 0.75
+lab[..., 1] += ojeras * (ref[..., 1] - lab[..., 1]) * 0.4
+lab[..., 2] += ojeras * (ref[..., 2] - lab[..., 2]) * 0.4
 # 3) luz general suave en la cara
 lab[..., 0] += cara * 4
 out = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
