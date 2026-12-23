@@ -17,6 +17,17 @@ const fmt = s => s
 
 const carruseles = [
   {
+    carpeta: '2026-12-23-mitos-sibo',
+    slides: [
+      { tipo: 'portada', foto: 'IMG_7763.jpg', pos: 'center 20%', abajo: true, partido: true, bajo: true, pill: 'SIBO', pre: 'Lo que más se oye…', titulo: '4 mitos del SIBO *que te frenan*', sub: 'Y lo que de verdad pasa.' },
+      { tipo: 'frase', kicker: 'Mito 1', titulo: '«Solo se cura con *antibióticos*»', cita: 'El antibiótico es una herramienta, no la única. Y sea cual sea el tratamiento, si no se trabaja la causa (digestión, movimiento intestinal, hábitos), es fácil que vuelva.' },
+      { tipo: 'frase', kicker: 'Mito 2', titulo: '«Tendrás que comer arroz y pollo *para siempre*»', cita: 'Las dietas restrictivas son temporales. El objetivo es reintroducir alimentos poco a poco y volver a comer variado.' },
+      { tipo: 'frase', kicker: 'Mito 3', titulo: '«Si quitas el gluten, *se arregla*»', cita: 'El gluten no es la causa del SIBO. Quitarlo sin motivo solo suma restricciones (salvo celiaquía o sensibilidad diagnosticada).' },
+      { tipo: 'frase', kicker: 'Mito 4', titulo: '«Si vuelve, es que *no tiene solución*»', cita: 'Si vuelve, es que hay algo por trabajar. Cuando se encuentra qué lo provoca y se trabaja, se puede mejorar.' },
+      { tipo: 'cierre', titulo: '¿Cuál te habían contado a ti?', texto: 'Te leo en comentarios 👇', boton: ['Para entender tu SIBO,', 'SÍGUEME'] },
+    ],
+  },
+  {
     carpeta: '2026-12-15-aperitivos-fodmap',
     slides: [
       { tipo: 'portada', foto: 'IMG_9790.jpg', pos: 'center 25%', abajo: true, deco: true, pill: 'Navidad sin hinchazón', pre: 'Para picar sin acabar hinchada', titulo: '6 aperitivos de Navidad *bajos en FODMAP*', sub: 'Fáciles y para toda la familia.' },
