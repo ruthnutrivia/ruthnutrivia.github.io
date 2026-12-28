@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía Navidad sin hinchazón · Ruth Jiménez</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --rojo:#9e2f2f; --rojo2:#c4473f; --verde:#2d5a46; --verde2:#5f8b6e; --oro:#c9a24a; --crema:#fbf5ea; --texto:#4a3328; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, sans-serif; color: var(--texto); font-size: 11pt; line-height: 1.55; }
+  .pag { width: 210mm; height: 297mm; padding: 40mm 20mm 22mm; position: relative; page-break-after: always; overflow: hidden;
+    background-color: var(--crema);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='none' stroke='%23e8d9c2' stroke-width='1.2' stroke-linecap='round'%3E%3Cg transform='translate(20 22)'%3E%3Cpath d='M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5'/%3E%3C/g%3E%3Cg transform='translate(66 64) scale(.7)'%3E%3Cpath d='M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5'/%3E%3C/g%3E%3C/g%3E%3Ccircle cx='70' cy='18' r='1.6' fill='%23ecdcc6'/%3E%3Ccircle cx='24' cy='72' r='1.3' fill='%23ecdcc6'/%3E%3C/svg%3E"); }
+  .pag:last-child { page-break-after: auto; }
+  .contenido { position: relative; z-index: 2; }
+  em { font-family: 'Playfair Display', serif; font-style: italic; color: var(--rojo); font-weight: 500; }
+  .kicker { font-weight: 600; font-size: 9pt; letter-spacing: .22em; text-transform: uppercase; color: var(--verde); }
+  .kicker::before { content: "✦ "; color: var(--oro); }
+  .kicker::after { content: " ✦"; color: var(--oro); }
+  h1 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 40pt; line-height: 1.05; }
+  h2 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 25pt; line-height: 1.12; margin: 6px 0 12px; color: var(--texto); }
+  .intro { font-size: 11.5pt; margin-bottom: 14px; }
+  .tj { background: #fff; border-radius: 16px; padding: 13px 18px; margin: 9px 0; display: flex; gap: 14px; border: 1px solid #efe2cf; box-shadow: 0 2px 0 #efe2cf; }
+  /* número como bola de Navidad */
+  .ic { flex: 0 0 34px; height: 34px; margin-top: 6px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #e0645b, var(--rojo) 70%); color: #fff;
+    display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 13pt; position: relative; }
+  .ic::before { content: ""; position: absolute; top: -6px; left: 50%; transform: translateX(-50%); width: 10px; height: 6px; background: var(--oro); border-radius: 2px 2px 0 0; }
+  .tj:nth-of-type(3n+2) .ic { background: radial-gradient(circle at 35% 30%, #7fae8f, var(--verde) 70%); }
+  .tj:nth-of-type(3n) .ic { background: radial-gradient(circle at 35% 30%, #e9cd84, #b38a32 70%); }
+  .ic.no { background: radial-gradient(circle at 35% 30%, #d9cbbb, #a8968a 70%) !important; }
+  .tj h3 { font-weight: 600; font-size: 12pt; margin-bottom: 2px; }
+  .tj p { font-weight: 300; font-size: 10.5pt; }
+  .cita { background: #fff; border: 1.5px dashed var(--oro); border-radius: 14px; padding: 14px 18px 14px 46px; margin-top: 14px; font-family: 'Playfair Display', serif; font-style: italic; font-size: 12pt; position: relative; }
+  .cita::before { content: "★"; position: absolute; left: 16px; top: 12px; color: var(--oro); font-style: normal; font-size: 15pt; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0 7px; }
+  th { text-align: left; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; padding: 0 12px; }
+  th.b { color: var(--verde); } th.c { color: var(--rojo); }
+  td { background: #fff; padding: 8px 12px; vertical-align: top; font-size: 10pt; font-weight: 300; border-top: 1px solid #efe2cf; border-bottom: 1px solid #efe2cf; }
+  td:first-child { border-radius: 12px 0 0 12px; font-weight: 600; font-size: 10.5pt; width: 22%; border-left: 4px solid var(--verde); }
+  td:last-child { border-radius: 0 12px 12px 0; }
+  .ok { color: var(--verde); font-weight: 600; } .ojo { color: var(--rojo); font-weight: 600; }
+  .pie { position: absolute; bottom: 12mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; font-size: 8.5pt; color: #a39187; letter-spacing: .08em; z-index: 2; }
+  .interior .pie { right: 36mm; }
+  .deco { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+  .receta { background: #fff; border-radius: 16px; padding: 14px 18px 14px 60px; margin: 10px 0; position: relative; border: 1px solid #efe2cf; }
+  .receta svg { position: absolute; left: 16px; top: 16px; width: 30px; height: 30px; }
+  .receta h3 { font-family: 'Playfair Display', serif; font-size: 14pt; margin-bottom: 4px; color: var(--verde); }
+  .receta p { font-size: 10.3pt; font-weight: 300; }
+
+  .portada { background: var(--rojo); background-image: radial-gradient(ellipse at 30% 35%, #b8403a 0%, var(--rojo) 55%, #7c2222 100%); color: #fbf0e1; padding: 26mm 20mm; }
+  .portada .kicker { color: #f6dcc0; } .portada .kicker::before, .portada .kicker::after { color: var(--oro); }
+  .portada h1 { color: #fbf0e1; font-size: 52pt; margin: 14px 0 10px; }
+  .portada h1 em { color: #f3cf86; }
+  .portada .script { font-family: 'Dancing Script', cursive; font-size: 30pt; color: #f3cf86; margin-top: 6px; }
+  .portada p { font-size: 12.5pt; font-weight: 300; max-width: 92mm; margin-top: 10px; }
+  .portada .firma { position: absolute; bottom: 22mm; left: 20mm; font-family: 'Playfair Display', serif; font-size: 14pt; z-index: 2; }
+  .portada .firma small { display: block; font-family: Inter; font-size: 9.5pt; font-weight: 300; opacity: .85; }
+
+  .cierre { background: var(--verde); background-image: radial-gradient(ellipse at 50% 40%, #3b6d56 0%, var(--verde) 60%, #213f32 100%); color: #fff; display: flex; flex-direction: column; justify-content: center; text-align: center; align-items: center; padding: 22mm 20mm; }
+  .cierre .kicker { color: #f3cf86; }
+  .cierre h2 { color: #fff; font-size: 29pt; max-width: 150mm; }
+  .cierre p { font-weight: 300; font-size: 12pt; max-width: 140mm; margin-top: 10px; }
+  .boton { margin-top: 22px; background: #fbf0e1; color: var(--texto); border-radius: 40px; padding: 14px 34px; font-size: 12pt; border: 2px solid var(--oro); }
+  .boton b { color: var(--rojo); }
+  .nota { font-size: 8.5pt; opacity: .85; margin-top: 26px; max-width: 140mm; }
+  .cierre .script { font-family: 'Dancing Script', cursive; font-size: 30pt; color: #f3cf86; margin-top: 18px; }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<div class="pag portada">
+  <svg class="deco" viewBox="0 0 210 297" id="nieve-portada"></svg>
+  <svg class="deco" viewBox="0 0 210 297">
+    <!-- árbol -->
+    <g transform="translate(150 150)">
+      <rect x="-6" y="98" width="12" height="14" rx="2" fill="#6b3f26"/>
+      <polygon points="0,10 -52,100 52,100" fill="#244c3a"/>
+      <polygon points="0,-12 -42,64 42,64" fill="#2d5a46"/>
+      <polygon points="0,-34 -32,30 32,30" fill="#3a6c54"/>
+      <polygon points="0,-52 -22,-2 22,-2" fill="#4a7d63"/>
+      <!-- guirnalda dorada -->
+      <path d="M-18,-6 Q0,6 20,-4" stroke="#e3bf6c" stroke-width="1.4" fill="none"/>
+      <path d="M-28,26 Q2,42 30,24" stroke="#e3bf6c" stroke-width="1.4" fill="none"/>
+      <path d="M-38,60 Q0,80 40,58" stroke="#e3bf6c" stroke-width="1.4" fill="none"/>
+      <path d="M-48,95 Q0,114 50,93" stroke="#e3bf6c" stroke-width="1.4" fill="none"/>
+      <!-- bolas -->
+      <g id="bolas-arbol"></g>
+      <!-- estrella -->
+      <polygon points="0,-68 3.5,-58.5 13.5,-58.5 5.5,-52.5 8.5,-43 0,-48.5 -8.5,-43 -5.5,-52.5 -13.5,-58.5 -3.5,-58.5" fill="#f3cf86"/>
+    </g>
+    <!-- regalos -->
+    <g transform="translate(96 247)">
+      <rect x="0" y="0" width="26" height="18" rx="2" fill="#2d5a46"/><rect x="11" y="0" width="4" height="18" fill="#e3bf6c"/>
+      <path d="M13,0 C6,-8 2,-2 13,0 C24,-2 20,-8 13,0" stroke="#e3bf6c" stroke-width="1.6" fill="none"/>
+    </g>
+    <g transform="translate(186 252)">
+      <rect x="0" y="0" width="20" height="14" rx="2" fill="#fbf0e1"/><rect x="8.5" y="0" width="3" height="14" fill="#c4473f"/>
+      <path d="M10,0 C5,-6 2,-1 10,0 C18,-1 15,-6 10,0" stroke="#c4473f" stroke-width="1.4" fill="none"/>
+    </g>
+    <!-- suelo nevado -->
+    <path d="M0,266 Q50,258 105,264 T210,262 V297 H0 Z" fill="#fbf0e1" opacity=".95"/>
+  </svg>
+  <div class="contenido">
+    <div class="kicker">Guía gratuita · Navidad 2026</div>
+    <h1>Navidad <em>sin</em><br>hinchazón</h1>
+    <div class="script">Disfruta de las fiestas</div>
+    <p>Lo que hago con mis pacientes para disfrutar de las comidas y cenas de estas fiestas sin pasarse el día pendientes de la barriga.</p>
+  </div>
+  <div class="firma" style="color:var(--texto)">Ruth Jiménez<small>Dietista · Hinchazón abdominal y SIBO · @ruthjimenez.nutrivia</small></div>
+</div>
+
+<div class="pag interior">
+  <div class="contenido">
+  <div class="kicker">Antes de la comida</div>
+  <h2>Llega <em>tranquila</em>, no hambrienta</h2>
+  <p class="intro">Lo que haces durante el día cuenta tanto como lo que comes en la cena.</p>
+  <div class="tj"><div class="ic">1</div><div><h3>No te saltes comidas para «guardar hueco»</h3><p>Llegar en ayunas hace que comas más deprisa y más cantidad. Haz tus comidas normales ese día, sencillas y suaves.</p></div></div>
+  <div class="tj"><div class="ic">2</div><div><h3>Si la cena es tarde, merienda algo con proteína</h3><p>Un yogur natural o sin lactosa, un puñado de frutos secos o una tostada con pavo. Llegarás con hambre, pero no con ansiedad.</p></div></div>
+  <div class="tj"><div class="ic">3</div><div><h3>Bebe agua durante el día</h3><p>Mejor en pequeños sorbos repartidos que mucha cantidad de golpe justo antes de comer.</p></div></div>
+  <div class="tj"><div class="ic">4</div><div><h3>Reduce las bebidas con gas y los chicles</h3><p>Añaden aire a tu sistema digestivo antes de empezar.</p></div></div>
+  <div class="tj"><div class="ic">5</div><div><h3>Ropa cómoda</h3><p>No es una tontería: un pantalón que aprieta empeora la sensación de hinchazón.</p></div></div>
+  </div>
+  <div class="pie"><span>@ruthjimenez.nutrivia</span><span>2</span></div>
+</div>
+
+<div class="pag interior">
+  <div class="contenido">
+  <div class="kicker">Durante la comida</div>
+  <h2>Disfruta, pero <em>con calma</em></h2>
+  <p class="intro">No se trata de decir que no a todo, sino de cómo comes.</p>
+  <div class="tj"><div class="ic">1</div><div><h3>Empieza por la verdura o la proteína</h3><p>Antes de lanzarte al pan o a los canapés. Te sacia y la digestión empieza mejor.</p></div></div>
+  <div class="tj"><div class="ic">2</div><div><h3>Elige lo que más te apetece</h3><p>Sírvete un poco de lo que de verdad te gusta, en vez de picar de todo durante horas.</p></div></div>
+  <div class="tj"><div class="ic">3</div><div><h3>Come despacio</h3><p>Suelta los cubiertos entre bocados y participa en la conversación. Tragar deprisa es tragar aire.</p></div></div>
+  <div class="tj"><div class="ic">4</div><div><h3>Alterna cada copa con agua sin gas</h3><p>Y si puedes, elige una bebida y quédate con ella en lugar de mezclar.</p></div></div>
+  <div class="tj"><div class="ic">5</div><div><h3>Escucha a tu cuerpo</h3><p>Para cuando estés a gusto, no cuando ya no puedas más. Siempre puedes repetir más tarde si te apetece.</p></div></div>
+  </div>
+  <div class="pie"><span>@ruthjimenez.nutrivia</span><span>3</span></div>
+</div>
+
+<div class="pag interior">
+  <div class="contenido">
+  <div class="kicker">En la mesa de Navidad</div>
+  <h2>Qué elegir si te hinchas <em>con facilidad</em></h2>
+  <p class="intro">No es una lista de prohibidos: cada persona tolera cosas distintas. Es una guía para elegir con más tranquilidad, en casa o en el restaurante.</p>
+  <table>
+    <tr><th></th><th class="b">Mejor opción</th><th class="c">Con cuidado</th></tr>
+    <tr><td>🦐 Aperitivos</td><td><span class="ok">✓</span> Langostinos y gambas cocidos o a la plancha, jamón, un poco de queso curado, espárragos</td><td><span class="ojo">!</span> Canapés y volovanes de pan u hojaldre, patés, salsa rosa o alioli, croquetas y fritos</td></tr>
+    <tr><td>🍲 Sopas y caldos</td><td><span class="ok">✓</span> Consomé, caldo, sopa de galets o de marisco</td><td><span class="ojo">!</span> Carn d’olla con garbanzos y col si las legumbres te sientan mal</td></tr>
+    <tr><td>🍗 Principales</td><td><span class="ok">✓</span> Pescado al horno (besugo, dorada, merluza), pavo o pollo asado, cordero o cochinillo en ración pequeña, con patata asada</td><td><span class="ojo">!</span> Rellenos con castañas, ciruelas y cebolla, salsas con nata, canelones con mucha bechamel, repetir plato</td></tr>
+    <tr><td>🍬 Dulces</td><td><span class="ok">✓</span> Elige uno o dos que te encanten: un trozo de turrón, un polvorón, unas mandarinas</td><td><span class="ojo">!</span> La bandeja a mano toda la sobremesa, el roscón con nata, los dulces «sin azúcar» con maltitol o sorbitol</td></tr>
+    <tr><td>🥂 Bebida</td><td><span class="ok">✓</span> Agua sin gas, una copa de vino, una infusión al final</td><td><span class="ojo">!</span> Cava, sidra y refrescos en cantidad (el gas hincha), mezclar bebidas</td></tr>
+  </table>
+  <div class="cita">Truco: sírvete en un plato pequeño lo que más te apetece en vez de picar de las bandejas. Y ojo con los dulces «sin azúcar»: suelen hinchar más que los normales.</div>
+  </div>
+  <div class="pie"><span>@ruthjimenez.nutrivia</span><span>4</span></div>
+</div>
+
+<div class="pag interior">
+  <div class="contenido">
+  <div class="kicker">Después y al día siguiente</div>
+  <h2>El día <em>después</em></h2>
+  <p class="intro">Si te levantas hinchada, tranquila: tu cuerpo sabe volver a su sitio. Solo necesita que no lo castigues.</p>
+  <div class="tj"><div class="ic">✓</div><div><h3>Camina 10–20 minutos después de comer</h3><p>Ayuda a que la digestión se ponga en marcha mucho más que quedarte en el sofá.</p></div></div>
+  <div class="tj"><div class="ic">✓</div><div><h3>Al día siguiente, comidas normales y sencillas</h3><p>Verdura cocinada, proteína suave (pescado, huevo, pollo) y arroz o patata.</p></div></div>
+  <div class="tj"><div class="ic">✓</div><div><h3>Agua e infusiones</h3><p>Tienes tres ideas en la página siguiente.</p></div></div>
+  <div class="tj"><div class="ic no">✕</div><div><h3>No ayunes para «compensar»</h3><p>Llegarás a la siguiente comida con más hambre y el ciclo se repite.</p></div></div>
+  <div class="tj"><div class="ic no">✕</div><div><h3>No te pases el día a base de ensalada</h3><p>Mucha verdura cruda de golpe puede hincharte más.</p></div></div>
+  <div class="tj"><div class="ic no">✕</div><div><h3>No recurras a laxantes por tu cuenta</h3><p>Si los necesitas a menudo, es algo que conviene valorar en consulta.</p></div></div>
+  </div>
+  <div class="pie"><span>@ruthjimenez.nutrivia</span><span>5</span></div>
+</div>
+
+<div class="pag interior">
+  <div class="contenido">
+  <div class="kicker">Para la sobremesa</div>
+  <h2>3 infusiones <em>reconfortantes</em></h2>
+  <p class="intro">Sencillas, calentitas y perfectas para la sobremesa o para la noche.</p>
+  <div class="receta"><svg viewBox="0 0 30 30"><path d="M5 12h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z" fill="#c4473f"/><path d="M21 14h2a3 3 0 0 1 0 6h-2" stroke="#c4473f" stroke-width="2" fill="none"/><path d="M10 9c-1-2 1-3 0-5M15 9c-1-2 1-3 0-5" stroke="#c9a24a" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><h3>Jengibre y limón</h3><p>Unas rodajas de jengibre fresco en agua caliente durante 5–10 minutos. Añade unas gotas de limón al servir.</p></div>
+  <div class="receta"><svg viewBox="0 0 30 30"><path d="M5 12h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z" fill="#2d5a46"/><path d="M21 14h2a3 3 0 0 1 0 6h-2" stroke="#2d5a46" stroke-width="2" fill="none"/><path d="M10 9c-1-2 1-3 0-5M15 9c-1-2 1-3 0-5" stroke="#c9a24a" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><h3>Menta poleo</h3><p>Una bolsita o unas hojas de menta fresca en agua caliente, 5 minutos. Ideal después de una comida copiosa. (Si tienes reflujo, mejor elige otra.)</p></div>
+  <div class="receta"><svg viewBox="0 0 30 30"><path d="M5 12h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z" fill="#b38a32"/><path d="M21 14h2a3 3 0 0 1 0 6h-2" stroke="#b38a32" stroke-width="2" fill="none"/><path d="M10 9c-1-2 1-3 0-5M15 9c-1-2 1-3 0-5" stroke="#c4473f" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><h3>Manzanilla con anís estrellado</h3><p>Manzanilla con una estrella de anís durante 5 minutos. Suave y perfecta antes de dormir.</p></div>
+  <div class="cita">Tómalas templadas y a pequeños sorbos. Son un gesto para cuidarte, no un remedio milagroso: lo que más cambia las cosas es cómo comes durante todo el día.</div>
+  </div>
+  <div class="pie"><span>@ruthjimenez.nutrivia</span><span>6</span></div>
+</div>
+
+<div class="pag cierre">
+  <svg class="deco" viewBox="0 0 210 297" id="nieve-cierre"></svg>
+  <div class="contenido" style="display:flex;flex-direction:column;align-items:center">
+  <div class="kicker">Y después de las fiestas…</div>
+  <h2>Si la hinchazón te acompaña todo el año, no tienes por qué vivir así</h2>
+  <p>Esta guía te ayuda estos días. Pero si te hinchas casi a diario, hay algo detrás que se puede entender y trabajar, con un plan adaptado a ti y sin vivir a base de prohibiciones.</p>
+  <div class="boton">Escríbeme <b>«VALORACIÓN»</b> y miramos tu caso en una llamada gratuita</div>
+  <div class="script">¡Feliz Navidad!</div>
+  <p class="nota">Esta guía contiene recomendaciones generales y no sustituye una consulta individual. Cada persona tolera los alimentos de forma distinta.</p>
+  </div>
+  <div class="pie" style="color:rgba(255,255,255,.8)"><span>Ruth Jiménez · Dietista</span><span>@ruthjimenez.nutrivia</span></div>
+</div>
+
+<script>
+// Decoración generada: nieve, guirnalda con bolas y acebo
+const NS='http://www.w3.org/2000/svg';
+function rnd(s){let x=Math.sin(s)*10000;return x-Math.floor(x);}
+function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;}
+function copo(g,x,y,r,col,op){const c=el('g',{transform:`translate(${x} ${y})`,stroke:col,'stroke-width':r/5,'stroke-linecap':'round',opacity:op});
+  for(let i=0;i<3;i++){c.appendChild(el('line',{x1:0,y1:-r,x2:0,y2:r,transform:`rotate(${i*60})`}));}g.appendChild(c);}
+function nieve(svg,n,seed,col,hueco){for(let i=0;i<n;i++){const x=rnd(seed+i)*210,y=rnd(seed+i*7.3)*297,s=rnd(seed+i*3.1);
+  if(hueco&&x>hueco[0]&&x<hueco[2]&&y>hueco[1]&&y<hueco[3])continue;
+  if(s>0.75)copo(svg,x,y,1.5+s*2.2,col,.55);else svg.appendChild(el('circle',{cx:x,cy:y,r:.4+s*1.1,fill:col,opacity:.35+s*.4}));}}
+nieve(document.getElementById('nieve-portada'),70,3,'#fbf0e1',[14,20,120,120]);
+nieve(document.getElementById('nieve-cierre'),90,11,'#fbf0e1',[18,85,192,225]);
+// bolas del árbol de portada
+const ba=document.getElementById('bolas-arbol');
+[[-10,10,'#c4473f'],[12,16,'#f3cf86'],[-20,44,'#f3cf86'],[6,48,'#c4473f'],[24,42,'#fbf0e1'],[-30,80,'#c4473f'],[-6,86,'#fbf0e1'],[18,84,'#f3cf86'],[36,88,'#c4473f'],[-2,-20,'#fbf0e1'],[-14,-28,'#f3cf86'],[10,-34,'#c4473f']]
+ .forEach(([x,y,c])=>{ba.appendChild(el('circle',{cx:x,cy:y,r:3.6,fill:c}));ba.appendChild(el('circle',{cx:x-1.1,cy:y-1.2,r:1,fill:'#fff',opacity:.6}));});
+// guirnalda + acebo en páginas interiores
+const colores=['#9e2f2f','#c9a24a','#2d5a46','#c4473f','#e3bf6c'];
+document.querySelectorAll('.pag.interior').forEach((p,k)=>{
+  const s=el('svg',{class:'deco',viewBox:'0 0 210 297'});
+  // rama de abeto ondulada
+  let d='M-5,6';for(let x=0;x<=215;x+=35){d+=` Q${x+17.5},${(x/35)%2?6:22} ${x+35},10`;}
+  s.appendChild(el('path',{d,stroke:'#2d5a46','stroke-width':5,fill:'none','stroke-linecap':'round'}));
+  s.appendChild(el('path',{d,stroke:'#5f8b6e','stroke-width':2,fill:'none','stroke-dasharray':'1.5 2.5','stroke-linecap':'round'}));
+  // bolas colgando
+  for(let i=0;i<9;i++){const x=12+i*23.5,len=3+rnd(k*13+i)*9,r=3.2+rnd(k*5+i)*1.6,c=colores[(i+k)%colores.length];
+    s.appendChild(el('line',{x1:x,y1:12,x2:x,y2:12+len,stroke:'#c9a24a','stroke-width':.4}));
+    s.appendChild(el('rect',{x:x-1.2,y:12+len-.6,width:2.4,height:1.6,fill:'#c9a24a',rx:.3}));
+    s.appendChild(el('circle',{cx:x,cy:12+len+r+.8,r,fill:c}));
+    s.appendChild(el('circle',{cx:x-r*.35,cy:12+len+r*.6,r:r*.28,fill:'#fff',opacity:.55}));}
+  // acebo en la esquina inferior derecha
+  const h=el('g',{transform:'translate(196 282) rotate(-20)'});
+  const hoja='M0,0 C4,-3 8,-2 12,-6 C11,-2 14,0 16,-1 C14,3 10,4 6,4 C3,4 1,2 0,0Z';
+  h.appendChild(el('path',{d:hoja,fill:'#2d5a46',transform:'rotate(180) scale(1.1)'}));
+  h.appendChild(el('path',{d:hoja,fill:'#3a6c54',transform:'rotate(230) scale(1.1)'}));
+  [[0,0],[3,2.5],[-2.5,3]].forEach(([x,y])=>h.appendChild(el('circle',{cx:x,cy:y,r:2.4,fill:'#c4473f'})));
+  s.appendChild(h);
+  p.insertBefore(s,p.firstChild);
+});
+</script>
+</body>
+</html>

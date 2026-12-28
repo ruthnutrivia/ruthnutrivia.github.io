@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#ddd}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 90% 70% at 50% 40%,#3a6e57 0%,#2d5a46 55%,#1f4233 100%);font-family:'DM Serif Display',serif;color:#fbf5ea}
+.s .nieve{position:absolute;left:0;top:0;width:1080px;height:1350px}
+h1{position:absolute;margin:0;font-weight:400;line-height:.92;letter-spacing:-3px;transform:scaleX(.86);transform-origin:left top}
+.handle{position:absolute;bottom:42px;left:0;right:0;text-align:center;font-family:Inter;font-size:26px;letter-spacing:2px;color:#e8d9a8;opacity:.8}
+.foto{position:absolute;right:70px;bottom:120px;width:470px;height:620px;border-radius:40px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:6px solid #c9a24a;
+ background:linear-gradient(160deg,#f1e9df,#d9c6ae)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.cta{position:absolute;left:80px;bottom:200px;width:420px;font-family:Inter;color:#fbf5ea;font-size:34px;line-height:1.4}
+.cta b{display:inline-block;margin-top:26px;background:#c9a24a;color:#1f4233;font-weight:600;padding:20px 34px;border-radius:60px;font-size:32px}
+</style></head><body>
+<template id="elf">
+<svg viewBox="0 0 400 720" xmlns="http://www.w3.org/2000/svg">
+ <defs><radialGradient id="cara" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#fbe3d2"/><stop offset="1" stop-color="#efc3a6"/></radialGradient>
+ <linearGradient id="rojo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8433b"/><stop offset="1" stop-color="#a92a25"/></linearGradient></defs>
+ <ellipse cx="200" cy="655" rx="165" ry="48" fill="url(#rojo)"/>
+ <ellipse cx="85" cy="660" rx="40" ry="30" fill="#7a1d19"/><ellipse cx="315" cy="660" rx="40" ry="30" fill="#7a1d19"/>
+ <path d="M120 455 Q110 560 105 640 L295 640 Q290 560 280 455 Z" fill="url(#rojo)"/>
+ SLOT_BRAZOS_ATRAS
+ <path d="M115 445 L145 482 L170 450 L200 488 L230 450 L255 482 L285 445 Q200 420 115 445Z" fill="#fff"/>
+ <circle cx="200" cy="340" r="92" fill="url(#cara)"/>
+ <ellipse cx="108" cy="345" rx="14" ry="20" fill="#efc3a6"/><ellipse cx="292" cy="345" rx="14" ry="20" fill="#efc3a6"/>
+ <path d="M112 300 Q140 262 200 268 Q262 262 290 300 Q270 288 245 292 Q225 280 200 290 Q175 278 150 292 Q128 288 112 300Z" fill="#6b3d22"/>
+ <g><ellipse cx="165" cy="338" rx="20" ry="23" fill="#fff"/><circle cx="168" cy="341" r="14" fill="#3b82c4"/><circle cx="169" cy="342" r="7" fill="#111"/><circle cx="173" cy="336" r="4" fill="#fff"/>
+ <ellipse cx="235" cy="338" rx="20" ry="23" fill="#fff"/><circle cx="238" cy="341" r="14" fill="#3b82c4"/><circle cx="239" cy="342" r="7" fill="#111"/><circle cx="243" cy="336" r="4" fill="#fff"/></g>
+ <path d="M145 310 Q163 302 182 310" stroke="#6b3d22" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M218 310 Q237 302 255 310" stroke="#6b3d22" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <circle cx="140" cy="378" r="17" fill="#f08c8c" opacity=".55"/><circle cx="260" cy="378" r="17" fill="#f08c8c" opacity=".55"/>
+ SLOT_BOCA
+ <path d="M112 292 Q140 140 245 30 Q262 18 262 40 Q255 160 290 292 Z" fill="url(#rojo)"/>
+ <rect x="100" y="262" width="200" height="50" rx="25" fill="#fff"/>
+ SLOT_BRAZOS_DELANTE
+</svg>
+</template>
+<div id="out"></div>
+<script>
+const nieve = () => { let s = ''; let r = 7; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 70; i++) { const x = rnd() * 1080, y = rnd() * 1350, d = 6 + rnd() * 22; s += `<circle cx="${x}" cy="${y}" r="${d}" fill="#fff" opacity=".18"/>`; }
+  return `<svg class="nieve" viewBox="0 0 1080 1350">${s}</svg>`; };
+const tpl = document.getElementById('elf').innerHTML;
+const elf = (atras, boca, delante) => tpl.replace('SLOT_BRAZOS_ATRAS', atras).replace('SLOT_BOCA', boca).replace('SLOT_BRAZOS_DELANTE', delante);
+const guante = (x, y, r = 26) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#e6e0d8" stroke-width="2"/>`;
+const brazo = d => `<path d="${d}" stroke="url(#rojo)" stroke-width="44" fill="none" stroke-linecap="round"/>`;
+const p1 = elf(brazo('M125 470 Q70 520 120 560 Q160 470 175 410') + brazo('M275 470 Q330 520 280 560 Q240 470 225 410'),
+  '', guante(180, 392, 30) + guante(220, 392, 30));
+let teclas = '';
+for (let c = 0; c < 4; c++) for (let f = 0; f < 2; f++) teclas += `<rect x="${157 + c * 30}" y="${570 + f * 26}" width="22" height="18" rx="4" fill="#555"/>`;
+const p2 = elf(brazo('M280 470 Q345 400 300 300'),
+  '<path d="M185 402 Q200 412 215 402" stroke="#b5544a" stroke-width="5" fill="none" stroke-linecap="round"/>',
+  guante(292, 292, 28) + brazo('M125 470 Q95 540 150 580') +
+  `<g transform="rotate(-12 200 570)"><rect x="140" y="520" width="150" height="110" rx="14" fill="#2b2b2b"/><rect x="155" y="532" width="120" height="28" rx="5" fill="#9bb59b"/>${teclas}</g>` + guante(162, 585, 26));
+const slides = [
+  `<div class="s">${nieve()}<div style="position:absolute;left:30px;bottom:0;width:470px">${p1}</div>
+   <h1 style="left:420px;top:330px;font-size:122px;width:800px">Me da pena<br>decirte <span style="color:#e3c06a">esto…</span></h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
+  `<div class="s">${nieve()}<div style="position:absolute;right:20px;bottom:0;width:500px">${p2}</div>
+   <h1 style="left:90px;top:260px;font-size:150px">Pero según<br>mis <span style="color:#e3c06a">cálculos…</span></h1>
+   <h1 style="left:90px;top:620px;font-size:62px;line-height:1.1;letter-spacing:-1px;color:#e8d9a8">quedan 6 días<br>para Nochebuena<br>y aún no tienes<br>un plan para tu<br>barriga</h1><div class="handle">@ruthjimenez.nutrivia</div></div>`,
+  `<div class="s">${nieve()}<h1 style="left:80px;top:130px;font-size:132px;width:1100px">¡Ya deberías<br>estar <span style="color:#e3c06a">siguiéndome!</span></h1>
+   <div class="cta">Estos días te cuento cómo llegar a Nochebuena <i>sin acabar hinchada</i>.<br><b>Sígueme 🎄</b></div>
+   <div class="foto"><img src="fotos/IMG_7632.png" style="object-position:center"></div><div class="handle">@ruthjimenez.nutrivia</div></div>`];
+document.getElementById('out').innerHTML = slides.join('');
+</script></body></html>

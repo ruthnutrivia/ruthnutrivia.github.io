@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía de bebidas antiinflamatorias · Ruth Jiménez</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --crema:#f3ede4; --marron:#5b4033; --marron2:#6e5649; --terra:#b05e51; --rosa:#f2dcd6; --salvia:#627e7a; --salvia2:#dfe7e2; --salvia3:#4f6b67; --gris:#a39187; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, sans-serif; color: var(--marron); font-size: 10.5pt; line-height: 1.55; font-weight: 300; }
+  .pag { width: 210mm; height: 297mm; padding: 22mm 20mm 22mm; position: relative; page-break-after: always; overflow: hidden; background: var(--crema); }
+  .pag:last-child { page-break-after: auto; }
+  .c { position: relative; z-index: 2; }
+  h1, h2, h3 { font-family: 'Source Serif 4', serif; color: var(--marron); }
+  em { font-family: 'Source Serif 4', serif; font-style: italic; color: var(--terra); font-weight: 400; }
+  .kicker { font-weight: 600; font-size: 8.5pt; letter-spacing: .24em; text-transform: uppercase; color: var(--terra); margin-bottom: 4px; }
+  h2 { font-weight: 700; font-size: 28pt; line-height: 1.1; }
+  .raya { width: 18mm; height: 2px; background: var(--terra); margin: 10px 0 16px; }
+  p { margin-bottom: 10px; }
+  b { font-weight: 600; }
+  .circ { position: absolute; border-radius: 50%; background: #ece1d4; z-index: 0; }
+  .pie { position: absolute; bottom: 11mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--gris); letter-spacing: .18em; text-transform: uppercase; z-index: 2; font-weight: 400; }
+
+  /* PORTADA */
+  .portada { display: flex; align-items: center; justify-content: center; text-align: center; }
+  .portada .centro { position: relative; z-index: 2; margin-top: -6mm; }
+  .portada .logo { width: 62mm; height: 62mm; }
+  .portada .nombre { font-family: 'Source Serif 4', serif; font-size: 26pt; margin-top: 12mm; color: var(--marron); }
+  .portada .nutrivia { font-size: 10pt; letter-spacing: .5em; text-transform: uppercase; color: var(--marron2); margin-top: 2mm; padding-left: .5em; font-weight: 400; }
+  .portada .raya { margin: 16mm auto 12mm; }
+  .portada h1 { font-weight: 700; font-size: 38pt; line-height: 1.08; }
+  .portada h1 em { font-size: 40pt; }
+  .portada .sub { font-size: 12pt; color: var(--marron2); margin-top: 9mm; }
+
+  /* BIENVENIDA */
+  .bienvenida .cab { display: flex; align-items: center; gap: 22px; }
+  .bienvenida .redonda { width: 40mm; height: 40mm; border-radius: 50%; object-fit: cover; object-position: 62% 28%; border: 4px solid #fff; box-shadow: 0 4px 16px rgba(91,64,51,.12); flex: 0 0 auto; }
+  .firma { font-family: 'Source Serif 4', serif; font-style: italic; color: var(--terra); font-size: 17pt; margin-top: 8px; }
+  .aviso { position: absolute; bottom: 20mm; left: 20mm; right: 20mm; z-index: 2; font-size: 7.5pt; color: var(--gris); line-height: 1.45; border-top: 1px solid #e3d7c8; padding-top: 7px; }
+
+  /* TARJETAS */
+  .caja { background: #fff; border-radius: 14px; padding: 13px 18px; margin: 12px 0; box-shadow: 0 2px 10px rgba(91,64,51,.05); }
+  .caja .kicker { margin-bottom: 8px; }
+  ul.dos { list-style: none; columns: 2; column-gap: 22px; }
+  ul.dos li, ul.una li { position: relative; padding-left: 14px; margin-bottom: 5px; break-inside: avoid; }
+  ul.una { list-style: none; }
+  ul.dos li::before, ul.una li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--terra); }
+  .momentos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
+  .momento { background: var(--rosa); border-radius: 14px; padding: 11px 15px; }
+  .momento:nth-child(2), .momento:nth-child(3) { background: var(--salvia2); }
+  .momento h3 { font-size: 12.5pt; font-weight: 700; margin-bottom: 2px; }
+  .momento p { margin: 0; font-size: 9.8pt; }
+  h2.peq { font-size: 21pt; margin-top: 14px; }
+
+  .receta { background: #fff; border-radius: 16px; padding: 13px 18px 11px; margin: 0 0 11px; position: relative; break-inside: avoid; box-shadow: 0 2px 10px rgba(91,64,51,.05); }
+  .receta .num { position: absolute; top: 10px; right: 16px; width: 11mm; height: 11mm; border-radius: 50%; background: var(--rosa); color: var(--terra); font-family: 'Source Serif 4', serif; font-weight: 600; font-size: 13pt; display: flex; align-items: center; justify-content: center; }
+  .receta h3 { font-size: 15pt; font-weight: 700; padding-right: 48px; }
+  .tags { margin: 4px 0 8px; }
+  .tag { display: inline-block; background: var(--salvia2); color: var(--salvia3); font-size: 7pt; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-right: 5px; }
+  .cols { display: grid; grid-template-columns: 44% 56%; gap: 12px; }
+  .cols .kicker { font-size: 7.5pt; margin-bottom: 3px; }
+  .cols ul, .cols ol { font-size: 9.8pt; padding-left: 0; }
+  .cols ul { list-style: none; } .cols ul li::before { content: "· "; color: var(--terra); font-weight: 700; }
+  .cols ol { padding-left: 16px; }
+  .nota { font-size: 8.8pt; font-style: italic; color: var(--marron2); margin: 7px 0 0; }
+  .tip { border: 1.5px dashed var(--terra); border-radius: 14px; padding: 11px 16px; margin: 0 0 10px; background: rgba(255,255,255,.5); }
+  .tip h3 { font-size: 12pt; font-weight: 700; margin-bottom: 2px; } .tip h3 em { font-size: 12pt; }
+  .tip p { margin: 0; font-size: 9.8pt; }
+
+  /* CIERRE */
+  .cierre { background: var(--salvia); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24mm 26mm; }
+  .cierre .circ { background: rgba(255,255,255,.08); }
+  .cierre h2 { color: #fff; font-size: 34pt; position: relative; z-index: 2; }
+  .cierre h2 em { color: #f2dcd6; }
+  .cierre .raya { background: #f2dcd6; margin: 14px auto 20px; }
+  .cierre p, .cierre a, .cierre .ig, .cierre img { position: relative; z-index: 2; }
+  .cierre p { font-size: 11.5pt; max-width: 140mm; }
+  .boton { display: inline-block; margin-top: 16px; background: var(--rosa); color: var(--marron); text-decoration: none; border-radius: 40px; padding: 15px 34px; font-size: 11pt; line-height: 1.45; }
+  .boton b { display: block; color: var(--terra); font-weight: 700; font-size: 12.5pt; }
+  .cierre .ig { margin-top: 22px; font-size: 9pt; letter-spacing: .22em; color: rgba(255,255,255,.85); }
+  .cierre .arquito { width: 50mm; height: 66mm; border-radius: 25mm 25mm 14px 14px; object-fit: cover; object-position: center 30%; border: 4px solid #f2dcd6; margin-bottom: 18px; }
+  .cierre .redonda { width: 42mm; height: 42mm; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 4px solid #f2dcd6; margin-bottom: 18px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="pag portada">
+  <div class="circ" style="width:120mm;height:120mm;top:-45mm;right:-45mm"></div>
+  <div class="circ" style="width:80mm;height:80mm;bottom:-30mm;left:-30mm;border-radius:0 40mm 0 0"></div>
+  <div class="centro">
+    <svg class="logo" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="#b05e51" stroke-width="3"/><circle cx="100" cy="100" r="84" fill="none" stroke="#e3d3c3" stroke-width="1.5"/>
+<path d="M100 172 C99 140 101 100 100 52" stroke="#5b4033" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M100 22 C110 32 112 46 100 58 C88 46 90 32 100 22Z" fill="#5b4033"/>
+<path d="M98 88 C84 74 62 74 52 86 C66 96 86 96 98 88Z" fill="#b05e51"/>
+<path d="M102 104 C114 88 136 86 146 94 C134 108 114 110 102 104Z" fill="#5b4033"/>
+<path d="M98 128 C86 116 68 116 60 124 C70 134 88 136 98 128Z" fill="#b05e51"/>
+<path d="M102 128 C112 116 130 114 138 120 C130 132 112 134 102 128Z" fill="#b05e51"/></svg>
+    <div class="nombre">Ruth Jiménez</div>
+    <div class="nutrivia">Nutrivia</div>
+    <div class="raya"></div>
+    <h1>Guía de bebidas<br><em>antiinflamatorias</em></h1>
+    <div class="sub">Recetas sencillas para acompañar tu día a día<br>y cuidar tu digestión</div>
+  </div>
+</section>
+
+<!-- 2 · BIENVENIDA -->
+<section class="pag bienvenida">
+  <div class="circ" style="width:90mm;height:90mm;top:-30mm;right:-30mm"></div>
+  <div class="c texto">
+    <div class="cab"><img class="redonda" src="img/ruth-sobre-mi.jpg" alt=""><div>
+    <div class="kicker">Bienvenida</div>
+    <h2>¡Hola! <em>Soy Ruth</em></h2>
+    <div class="raya" style="margin-bottom:0"></div></div></div>
+    <div style="height:16px"></div>
+    <p>Soy dietista especializada en hinchazón y SIBO, y creadora del método <b>Libertad Digestiva</b>.</p>
+    <p>Sé lo que es pasar el día pendiente de la barriga. Y sé también que cuidar tu digestión no va solo de lo que comes: también influye <b>lo que bebes y cuándo lo bebes</b>.</p>
+    <p>En esta guía encontrarás <b>ocho bebidas sencillas</b>, con ingredientes que tienes en cualquier supermercado, para tomar en distintos momentos del día. Están pensadas para acompañarte, hidratarte y ayudarte a sentirte más ligera.</p>
+    <p>Mi consejo: <b>empieza por una o dos</b>, pruébalas durante unos días y fíjate en cómo te sientan. Cada cuerpo es diferente, y escucharte es parte del proceso.</p>
+    <p>Espero que la disfrutes tanto como yo he disfrutado preparándola para ti.</p>
+    <div class="firma">Con cariño, Ruth</div>
+  </div>
+  <div class="aviso">Esta guía es orientativa y no sustituye una consulta personalizada. Si estás embarazada o en periodo de lactancia, tomas medicación (por ejemplo, anticoagulantes) o tienes alguna patología, consulta con tu profesional de salud antes de incorporar estas bebidas, especialmente las que llevan cúrcuma, té o menta.</div>
+  <div class="pie"><span>Ruth Jiménez · Nutrivia</span><span>2</span></div>
+</section>
+
+<!-- 3 · POR QUÉ Y CUÁNDO -->
+<section class="pag">
+  <div class="c">
+    <div class="kicker">Antes de empezar</div>
+    <h2>¿Por qué <em>tomarlas?</em></h2>
+    <div class="raya"></div>
+    <p>Estas bebidas no son milagrosas, pero sí un pequeño hábito que suma. Sus ingredientes, como el jengibre, la cúrcuma o la menta, se han usado tradicionalmente para cuidar la digestión.</p>
+    <div class="caja">
+      <div class="kicker">Lo que pueden aportarte</div>
+      <ul class="dos">
+        <li>Te ayudan a hidratarte a lo largo del día.</li>
+        <li>Son una alternativa a picar entre horas.</li>
+        <li>Pueden ayudarte a sentirte más ligera tras las comidas.</li>
+        <li>Sin azúcar añadido y casi sin calorías.</li>
+        <li>Templadas, favorecen una digestión más cómoda.</li>
+        <li>Convierten un momento del día en un ritual para ti.</li>
+      </ul>
+    </div>
+    <h2 class="peq">¿Cuándo <em>tomarlas?</em></h2>
+    <div class="momentos">
+      <div class="momento"><h3>Al despertar</h3><p>Una bebida templada en ayunas ayuda a «despertar» tu sistema digestivo con suavidad.</p></div>
+      <div class="momento"><h3>Entre comidas</h3><p>Te hidratan y te ayudan a espaciar las comidas sin picar, algo clave si tienes SIBO.</p></div>
+      <div class="momento"><h3>Después de comer</h3><p>Una infusión suave, poco a poco, puede hacer la digestión más llevadera.</p></div>
+      <div class="momento"><h3>Por la noche</h3><p>Elige opciones sin teína para no alterar tu descanso.</p></div>
+    </div>
+    <div class="caja">
+      <div class="kicker">Ten en cuenta</div>
+      <ul class="una">
+        <li>Si te notas hinchada, no bebas grandes cantidades justo después de comer: mejor a sorbos.</li>
+        <li>Si tienes el hierro bajo, evita el té justo después de las comidas.</li>
+        <li>Si tienes reflujo, la menta puede empeorarlo en algunas personas.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pie"><span>Ruth Jiménez · Nutrivia</span><span>3</span></div>
+</section>
+
+<!-- 4 · PARA EMPEZAR EL DÍA -->
+<section class="pag">
+  <div class="c">
+    <div class="kicker">Las recetas</div>
+    <h2>Para empezar <em>el día</em></h2>
+    <div class="raya"></div>
+
+    <div class="receta"><span class="num">01</span>
+      <h3>Agua templada con limón y jengibre</h3>
+      <div class="tags"><span class="tag">En ayunas</span><span class="tag">Templada</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 taza de agua</li><li>2 rodajas finas de jengibre fresco</li><li>El zumo de ½ limón</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Calienta el agua sin que llegue a hervir.</li><li>Añade el jengibre y deja reposar 5 minutos.</li><li>Incorpora el limón justo antes de tomarla.</li></ol></div>
+      </div>
+      <p class="nota">Ideal como primer gesto del día, antes del desayuno.</p>
+    </div>
+
+    <div class="receta"><span class="num">02</span>
+      <h3>Infusión dorada</h3>
+      <div class="tags"><span class="tag">En ayunas</span><span class="tag">Fría o caliente</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 taza de agua</li><li>½ cdta. de cúrcuma en polvo</li><li>¼ cdta. de canela de Ceilán</li><li>¼ cdta. de jengibre en polvo o rallado</li><li>Una pizca de pimienta negra</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Calienta el agua a fuego medio.</li><li>Añade las especias y remueve bien.</li><li>Deja infusionar 3–4 minutos y sirve.</li></ol></div>
+      </div>
+      <p class="nota">La pimienta ayuda a aprovechar mejor la cúrcuma. Para tomarla fría, deja que se enfríe y añade hielo.</p>
+    </div>
+
+    <div class="receta"><span class="num">03</span>
+      <h3>Té verde con jengibre y lima</h3>
+      <div class="tags"><span class="tag">Media mañana</span><span class="tag">Con teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 cdta. de té verde</li><li>1–2 rodajas de jengibre</li><li>1 rodaja de lima</li><li>220 ml de agua</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Calienta el agua con el jengibre y la lima.</li><li>Cuando esté a punto de hervir, retírala y añade el té.</li><li>Deja reposar 2 minutos como máximo y cuela.</li></ol></div>
+      </div>
+      <p class="nota">Si lo dejas más tiempo, amarga. Evítalo por la tarde si te cuesta dormir.</p>
+    </div>
+  </div>
+  <div class="pie"><span>Ruth Jiménez · Nutrivia</span><span>4</span></div>
+</section>
+
+<!-- 5 · ENTRE HORAS -->
+<section class="pag">
+  <div class="c">
+    <div class="kicker">Las recetas</div>
+    <h2>Para <em>entre horas</em></h2>
+    <div class="raya"></div>
+
+    <div class="receta"><span class="num">04</span>
+      <h3>Agua fresca de pepino, menta y lima</h3>
+      <div class="tags"><span class="tag">Fría</span><span class="tag">Sin teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 litro de agua</li><li>½ pepino en rodajas</li><li>Un puñado de hojas de menta</li><li>1 lima en rodajas</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Pon todos los ingredientes en una jarra.</li><li>Deja reposar en la nevera al menos 1 hora.</li><li>Tómala a lo largo del día.</li></ol></div>
+      </div>
+      <p class="nota">Perfecta para llevar al trabajo en una botella y no olvidarte de beber.</p>
+    </div>
+
+    <div class="receta"><span class="num">05</span>
+      <h3>Agua de fresas y albahaca</h3>
+      <div class="tags"><span class="tag">Fría</span><span class="tag">Sin teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 litro de agua</li><li>5–6 fresas en láminas</li><li>4–5 hojas de albahaca</li><li>Unas gotas de limón</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Machaca ligeramente la albahaca para que suelte su aroma.</li><li>Añádela a la jarra con las fresas y el limón.</li><li>Reposa en frío 1 hora antes de servir.</li></ol></div>
+      </div>
+      <p class="nota">Una forma de beber agua con un toque dulce, sin azúcar.</p>
+    </div>
+
+    <div class="receta"><span class="num">06</span>
+      <h3>Infusión digestiva de menta, melisa y jengibre</h3>
+      <div class="tags"><span class="tag">Tras las comidas</span><span class="tag">Sin teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 litro de agua</li><li>½ cda. de menta piperita seca</li><li>½ cda. de melisa seca</li><li>2 rodajas de jengibre</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Lleva el agua a ebullición con el jengibre.</li><li>Apaga el fuego, añade las hierbas y tapa 5–7 minutos.</li><li>Cuela y guarda en la nevera hasta 2–3 días.</li></ol></div>
+      </div>
+      <p class="nota">Toma medio vaso entre comidas o un rato después de cenar. Si el jengibre te resulta fuerte, añade más agua.</p>
+    </div>
+  </div>
+  <div class="pie"><span>Ruth Jiménez · Nutrivia</span><span>5</span></div>
+</section>
+
+<!-- 6 · TARDE Y NOCHE -->
+<section class="pag">
+  <div class="c">
+    <div class="kicker">Las recetas</div>
+    <h2>Para <em>la tarde y la noche</em></h2>
+    <div class="raya"></div>
+
+    <div class="receta"><span class="num">07</span>
+      <h3>Leche dorada</h3>
+      <div class="tags"><span class="tag">Por la noche</span><span class="tag">Sin teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 taza de bebida de almendra sin azúcar</li><li>½ cdta. de cúrcuma</li><li>¼ cdta. de canela de Ceilán</li><li>¼ cdta. de jengibre</li><li>Una pizca de pimienta negra</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Calienta la bebida vegetal a fuego suave.</li><li>Añade las especias y remueve sin parar.</li><li>Retira antes de que hierva y sirve.</li></ol></div>
+      </div>
+      <p class="nota">Un final del día reconfortante. No la tomes el mismo día que la infusión dorada: mejor alterna una y otra.</p>
+    </div>
+
+    <div class="receta"><span class="num">08</span>
+      <h3>Infusión de naranja y canela</h3>
+      <div class="tags"><span class="tag">Tarde</span><span class="tag">Sin teína</span></div>
+      <div class="cols">
+        <div><div class="kicker">Necesitas</div><ul><li>1 taza de agua</li><li>La piel de ½ naranja (sin la parte blanca)</li><li>1 rama de canela de Ceilán</li></ul></div>
+        <div><div class="kicker">Cómo se hace</div><ol><li>Hierve el agua con la canela 5 minutos.</li><li>Apaga el fuego y añade la piel de naranja.</li><li>Tapa, deja reposar 5 minutos y cuela.</li></ol></div>
+      </div>
+      <p class="nota">Usa naranja ecológica o lávala bien. Huele a hogar y sustituye el «algo dulce» de la tarde.</p>
+    </div>
+
+    <div class="tip"><h3><em>Tip ·</em> Prepara de una vez para varios días</h3><p>Haz más cantidad de tu infusión favorita y viértela en una cubitera, con una hoja de menta en cada hueco. Cuando la quieras, pon 3–4 cubitos en una taza con agua caliente, o en un vaso si la prefieres fría.</p></div>
+    <div class="tip"><h3><em>Tip ·</em> Jengibre y hierbas siempre a mano</h3><p>Lava el jengibre, córtalo en rodajas y congélalo en un táper pequeño. Haz lo mismo con la menta o la albahaca. Podrás echarlos directamente al agua caliente, sin descongelar.</p></div>
+  </div>
+  <div class="pie"><span>Ruth Jiménez · Nutrivia</span><span>6</span></div>
+</section>
+
+<!-- 7 · CIERRE -->
+<section class="pag cierre">
+  <div class="circ" style="width:80mm;height:80mm;top:-25mm;left:-25mm"></div>
+  <div class="circ" style="width:110mm;height:110mm;bottom:-40mm;right:-40mm"></div>
+  <img class="arquito" src="img/ruth-movil.jpg" alt="">
+  <h2>Y ahora, <em>¿qué?</em></h2>
+  <div class="raya"></div>
+  <p>Estas bebidas son un buen primer paso, pero la hinchazón casi nunca se resuelve con un solo cambio.</p>
+  <p>Si quieres entender qué le pasa de verdad a tu digestión y volver a comer variado y sin miedo, te acompaño en <b>Libertad Digestiva</b>.</p>
+  <a class="boton" href="https://calendar.app.google/HjcT9sDNhNZbky9Q6"><b>Reserva tu valoración gratuita</b>20 minutos para mirar tu caso juntas</a>
+  <div class="ig">@RUTHJIMENEZ.NUTRIVIA</div>
+</section>
+
+</body>
+</html>
